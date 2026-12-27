@@ -1,2 +1,2 @@
-#Repositorio de david y su primera vez en github
+# Repositorio de david 
 Mi primer repositorio
